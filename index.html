@@ -97,7 +97,9 @@ p{margin:0 0 14px}
 .hero-facts span{display:block;font-size:12px;color:var(--ink-soft);line-height:1.5}
 .hero-facts b{display:block;font-family:var(--latin);font-size:clamp(18px,4vw,24px);line-height:1.3;color:var(--rose)}
 .hero-facts b small{font-family:"Noto Sans JP",sans-serif;font-size:12px;font-weight:500}
-.hero-actions{margin-top:24px}
+.hero-actions{margin-top:24px;display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.hero-actions .btn-tour{background:var(--sage);color:#fff;box-shadow:0 8px 20px rgba(69,112,88,.25)}
+@media (max-width:420px){.hero-actions .btn{padding:13px 12px;font-size:14px}}
 
 /* concept */
 .concept{display:grid;gap:14px}
@@ -209,7 +211,7 @@ footer p{margin:0 0 6px}
       <li><span>全8室</span><b>個室</b></li>
       <li><span>家賃</span><b>45,000<small>円</small></b></li>
     </ul>
-    <div class="hero-actions"><a class="btn btn-primary" href="#contact">お問い合わせ</a></div>
+    <div class="hero-actions"><a class="btn btn-tour" href="tour/index.html">3Dで内覧する</a><a class="btn btn-primary" href="#contact">お問い合わせ</a></div>
   </div>
 </section>
 
